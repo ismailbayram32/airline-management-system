@@ -8,6 +8,12 @@ The program focuses on applying **Object-Oriented Programming (OOP)** principles
 📌 **This project was developed by a team of 2 people.**
 
 ---
+## 👤 Authors
+
+-İsmail Bayram
+-Emir Özkılıç
+
+---
 
 ## 🎯 Project Goal
 
