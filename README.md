@@ -11,7 +11,7 @@ The program focuses on applying **Object-Oriented Programming (OOP)** principles
 ## 👤 Authors
 
 - İsmail Bayram
-- Emir Özkılıç
+- Emir Özkılıç 
 
 ---
 
