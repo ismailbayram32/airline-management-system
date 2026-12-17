@@ -10,8 +10,8 @@ The program focuses on applying **Object-Oriented Programming (OOP)** principles
 ---
 ## 👤 Authors
 
-- İsmail Bayram
-- Emir Özkılıç 
+- İsmail Bayram ([@ismailbayram32](https://github.com/ismailbayram32))
+- Emir Özkılıç ([@EmirOzkilic](https://github.com/EmirOzkilic))
 
 ---
 
